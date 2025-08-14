@@ -1,0 +1,3 @@
+id,usuario,senha,nome,email,perfil
+1,admin,admin123,Administrador,admin@sistema.com,admin
+2,usuario,user123,Usuário Padrão,usuario@sistema.com,usuario 
